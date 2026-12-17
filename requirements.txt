@@ -1,0 +1,7 @@
+numpy>=1.23
+opencv-python>=4.5
+Pillow>=9.0
+reportlab>=3.6
+# Intel RealSense SDK Python wrapper (needed only for the real camera; the app
+# runs in SIMULATION mode without it):
+pyrealsense2>=2.50
